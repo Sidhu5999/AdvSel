@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move &apos;cdata.json&apos; to &apos;ConfigAppData&apos;" description="Move &apos;cdata.json&apos; to &apos;ConfigAppData&apos;" destination="ConfigAppData" element1="resourcesoftestdata/cdata.json" flags="7" id="org.eclipse.ltk.core.refactoring.move.resources" resources="1" stamp="1749183922855" updateReferences="true"/>
+</session>

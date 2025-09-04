@@ -1,0 +1,11 @@
+package com.comcast.crm.Objectrepositoryutility;
+
+import org.openqa.selenium.WebDriver;
+
+public class DeleteCampaignPage {
+	
+	WebDriver driver=null;
+	HomePage p1=new HomePage(driver);
+//	p1.
+
+}

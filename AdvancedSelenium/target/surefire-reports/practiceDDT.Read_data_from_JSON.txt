@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: practiceDDT.Read_data_from_JSON
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.28 s -- in practiceDDT.Read_data_from_JSON

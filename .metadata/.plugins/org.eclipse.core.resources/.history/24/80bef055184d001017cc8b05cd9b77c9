@@ -1,0 +1,16 @@
+package com.comcast.crm.Objectrepositoryutility;
+
+
+
+public class DeleteCampaignPage {
+	
+	WebDriver driver
+	
+
+   public DeleteCampaignPage(WebDriver driver) {
+	   this.driver=driver;
+	   PageFactor 
+   }
+	
+	
+}
